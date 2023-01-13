@@ -20,17 +20,17 @@
 ## Server Feature
 1. _CREATE Server_ : as a logged in user, I want to be able to create a new server and input a name for it. 
 2. _READ Server_ : as a logged in user and member of a server, I want to be able to see all the content of the server i am a member of. 
-3. _UPDATE Server_ : as a logged in user and member of a server, I want to be able to make posts/messages in the server. As the owner of posts , I want to be able to delete my own posts. As the owner of the server, I want to be able to update the name of my server.
+3. _UPDATE Server_ :  As the owner of a server and logged in user, I want to be able to update the name of my server.
 4. _DELETE server_ : as a logged user and owner of the server, I want to be able to delete my server. 
 
 ## Channel Feature
-1. _CREATE_ : As a logged-in user with an admin role, i want to be able to create a new channel in the server.
+1. _CREATE_ : As a logged-in user, i want to be able to create a new channel in the server.
 2. _READ_ : As a logged-in user I want to be able to read the content inside a channel.
 3. _UPDATE_ : As a logged-in user, I want to be able to post messages and files inside a channel.
-4. _DELETE_ : As a logged-in user, I want to be able to delete my own posts inside a channel, so that I can remove my errors or irrelevant information. As a logged-in user AND channel owner, I want to be able to delete a channel.
+4. _DELETE_ : As a logged-in user, I want to be able to delete my own posts inside a channel, so that I can remove my errors or irrelevant information. As a logged-in user AND channel owner, I want to be able to delete my channel.
 
 ## Private Channel
-1. As a logged-in user server owner, i want to be able to create private channels and also be able to request the access to join private channels.
+1. As a logged-in user server owner, i want to be able to create private channels.
 
 ## DM Feature 
 1. As a logged in user, I want to be able to direct message another person. 
@@ -38,7 +38,7 @@
 
 
 ## Live Chat Feature
-1. _LOGGED-IN_ : As a user, I want to be able to access the love chat feature only if I'm logged in.
+1. _LOGGED-IN_ : As a user, I want to be able to access the live chat feature only if I'm logged in.
 2. _PREVIOUS MESSAGES_ : As a user, i want to be able to see previous messages in the live chat.
 3. _USER IS TYPING_ : As a user, I want to be able to see when other users are typing in the live chat
 
