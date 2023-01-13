@@ -20,7 +20,7 @@
 * logged in users can create private channels. 
 
 ## DM Feature
-*logged in users can direct message another user
+* logged in users can direct message another user
 * logged in users can see their conversation history and live messages in real time. 
 
 ## Live Chat Feature
