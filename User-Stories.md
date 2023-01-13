@@ -29,7 +29,7 @@
 3. _UPDATE_ : As a logged-in user, I want to be able to post messages and files inside a channel.
 4. _DELETE_ : As a logged-in user, I want to be able to delete my own posts inside a channel, so that I can remove my errors or irrelevant information. As a logged-in user AND channel owner, I want to be able to delete a channel.
 
-## PRIVATE CHANNEL
+## Private Channel
 1. As a logged-in user server owner, i want to be able to create private channels and also be able to request the access to join private channels.
 
 ## DM Feature 
