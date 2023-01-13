@@ -16,7 +16,7 @@
 * logged in users who are members of a server can make and delete posts inside of that channel. 
 * logged in users who are also the server owner can delete channels. 
 
-##Private Channel 
+## Private Channel 
 * logged in users can create private channels. 
 
 ## DM Feature
